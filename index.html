@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOOPS • Baschet România</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        .title-font { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.04em; }
+
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.85), rgba(0,0,0,0.95)), 
+                        url('https://source.unsplash.com/random/2000x1200/?nba-court-night') center/cover no-repeat;
+        }
+
+        .nba-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nba-card:hover {
+            transform: scale(1.04);
+            box-shadow: 0 25px 50px -12px rgb(249 115 22 / 0.35);
+        }
+
+        .highlight-slide {
+            transition: all 0.6s ease;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+    <!-- Top Bar (ca la NBA) -->
+    <div class="bg-black py-2 text-center text-xs tracking-widest border-b border-orange-500/30">
+        SEZONUL 2025-2026 • LIGA NAȚIONALĂ &amp; NBA
+    </div>
+
+    <!-- Navbar -->
+    <nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <span class="text-4xl">🏀</span>
+                <h1 class="title-font text-4xl font-bold tracking-tighter text-orange-500">HOOPS</h1>
+            </div>
+
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#acasa" class="hover:text-orange-500 transition">HOME</a>
+                <a href="#highlights" class="hover:text-orange-500 transition">HIGHLIGHTS</a>
+                <a href="#jucatori" class="hover:text-orange-500 transition">JUCĂTORI</a>
+                <a href="#echipe" class="hover:text-orange-500 transition">ECHIPE</a>
+                <a href="#stiri" class="hover:text-orange-500 transition">ȘTIRI</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="alert('Scoreboard live - momentan demo 🏀')" 
+                        class="bg-zinc-900 hover:bg-zinc-800 px-5 py-2 rounded-xl text-sm flex items-center gap-2 border border-orange-500/50">
+                    <i class="fa-solid fa-circle text-green-400 animate-pulse"></i>
+                    LIVE SCORES
+                </button>
+                <a href="#contact" class="bg-orange-500 text-black px-7 py-3 rounded-2xl font-semibold hover:bg-white transition">Alătură-te</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="acasa" class="hero-bg h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="inline-flex bg-white/10 backdrop-blur px-6 py-2 rounded-full text-sm mb-6">
+                <span class="text-orange-400">●</span> &nbsp; ASTĂZI • 4 MECI ÎN LIGA NAȚIONALĂ
+            </div>
+            <h2 class="title-font text-7xl md:text-[5.5rem] leading-none font-bold mb-6 tracking-tighter">
+                EVERY DRIBBLE<br>COUNTS
+            </h2>
+            <p class="max-w-xl mx-auto text-xl text-zinc-300">
+                Comunitatea ta de baschet. Știri, highlights, legende și meciuri live.
+            </p>
+            <div class="mt-12 flex justify-center gap-6">
+                <a href="#highlights" class="px-10 py-5 bg-white text-black font-bold rounded-2xl text-lg hover:bg-orange-500 hover:text-white transition">Vezi Highlights</a>
+                <a href="#stiri" class="px-10 py-5 border-2 border-white rounded-2xl text-lg hover:bg-white/10 transition">Ultimele Știri</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Scores (inspirat din NBA) -->
+    <section class="bg-zinc-900 py-8 border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm">
+                <div class="bg-zinc-800 rounded-2xl p-5 flex justify-between items-center">
+                    <div>
+                        <div class="font-bold">U-BT Cluj</div>
+                        <div class="text-xs text-zinc-500">vs CSU Sibiu</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-3xl font-bold text-orange-500">98 - 87</div>
+                        <div class="text-xs text-green-400">FINAL</div>
+                    </div>
+                </div>
+                <div class="bg-zinc-800 rounded-2xl p-5 flex justify-between items-center">
+                    <div>
+                        <div class="font-bold">CSM Oradea</div>
+                        <div class="text-xs text-zinc-500">vs Rapid București</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-3xl font-bold">112 - 104</div>
+                        <div class="text-xs text-green-400">FINAL</div>
+                    </div>
+                </div>
+                <div class="bg-zinc-800 rounded-2xl p-5 flex justify-between items-center opacity-75">
+                    <div>
+                        <div class="font-bold">Lakers</div>
+                        <div class="text-xs text-zinc-500">vs Warriors</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-3xl font-bold">121 - 118</div>
+                        <div class="text-xs text-amber-400">FINAL</div>
+                    </div>
+                </div>
+                <div class="bg-zinc-800 rounded-2xl p-5 flex justify-between items-center">
+                    <div class="text-orange-500 font-medium">Vezi toate scorurile →</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights -->
+    <section id="highlights" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-baseline mb-10">
+                <h2 class="title-font text-5xl font-bold">Top Highlights</h2>
+                <a href="#" class="text-orange-500 flex items-center gap-2 text-sm hover:gap-3 transition">Toate highlight-urile <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="nba-card bg-zinc-900 rounded-3xl overflow-hidden">
+                    <img src="https://source.unsplash.com/random/800x450/?basketball-dunk" alt="Dunk" class="w-full">
+                    <div class="p-6">
+                        <div class="text-xs text-orange-500">30 MARTIE 2026</div>
+                        <h3 class="font-bold text-2xl mt-2">Dunk-ul sezonului – U-BT Cluj</h3>
+                        <p class="text-zinc-400 text-sm mt-3">Andrei și-a arătat forța în ultimul sfert.</p>
+                    </div>
+                </div>
+
+                <div class="nba-card bg-zinc-900 rounded-3xl overflow-hidden">
+                    <img src="https://source.unsplash.com/random/800x450/?stepback-three" alt="3 pointer" class="w-full">
+                    <div class="p-6">
+                        <div class="text-xs text-orange-500">NBA • IERI</div>
+                        <h3 class="font-bold text-2xl mt-2">Curry cu 9 triple consecutive</h3>
+                        <p class="text-zinc-400 text-sm mt-3">Splash Brother lovește din nou.</p>
+                    </div>
+                </div>
+
+                <div class="nba-card bg-zinc-900 rounded-3xl overflow-hidden">
+                    <img src="https://source.unsplash.com/random/800x450/?lebron-block" alt="Block" class="w-full">
+                    <div class="p-6">
+                        <div class="text-xs text-orange-500">NBA</div>
+                        <h3 class="font-bold text-2xl mt-2">LeBron block-ul care a decis meciul</h3>
+                        <p class="text-zinc-400 text-sm mt-3">The King nu lasă nimic la voia întâmplării.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jucători & Legende -->
+    <section id="jucatori" class="py-20 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="title-font text-5xl font-bold text-center mb-16">Jucătorii care definesc jocul</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Poți adăuga mai mulți jucători români + internaționali -->
+                <div class="text-center nba-card">
+                    <img src="https://source.unsplash.com/random/400x400/?nba-player" alt="" class="rounded-3xl mx-auto mb-4 shadow-2xl">
+                    <h4 class="font-bold text-xl">LeBron James</h4>
+                    <p class="text-orange-500 text-sm">Lakers • 4x Campion</p>
+                </div>
+                <div class="text-center nba-card">
+                    <img src="https://source.unsplash.com/random/400x400/?steph-curry" alt="" class="rounded-3xl mx-auto mb-4 shadow-2xl">
+                    <h4 class="font-bold text-xl">Stephen Curry</h4>
+                    <p class="text-orange-500 text-sm">Warriors • 4x Campion</p>
+                </div>
+                <div class="text-center nba-card">
+                    <img src="https://source.unsplash.com/random/400x400/?romanian-basketball-player" alt="" class="rounded-3xl mx-auto mb-4 shadow-2xl">
+                    <h4 class="font-bold text-xl">Andrei Ionescu</h4>
+                    <p class="text-orange-500 text-sm">U-BT Cluj • Star LN</p>
+                </div>
+                <div class="text-center nba-card">
+                    <img src="https://source.unsplash.com/random/400x400/?michael-jordan" alt="" class="rounded-3xl mx-auto mb-4 shadow-2xl">
+                    <h4 class="font-bold text-xl">Michael Jordan</h4>
+                    <p class="text-orange-500 text-sm">The GOAT</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Echipe -->
+    <section id="echipe" class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="title-font text-5xl font-bold text-center mb-16">Echipele noastre</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+                <div class="bg-gradient-to-br from-red-900 to-zinc-900 rounded-3xl p-8 text-center nba-card">U-BT Cluj</div>
+                <div class="bg-gradient-to-br from-blue-900 to-zinc-900 rounded-3xl p-8 text-center nba-card">CSM Oradea</div>
+                <div class="bg-gradient-to-br from-yellow-900 to-zinc-900 rounded-3xl p-8 text-center nba-card">CSU Sibiu</div>
+                <div class="bg-gradient-to-br from-green-900 to-zinc-900 rounded-3xl p-8 text-center nba-card">Rapid București</div>
+                <div class="bg-gradient-to-br from-purple-900 to-zinc-900 rounded-3xl p-8 text-center nba-card">BC Timișoara</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Știri -->
+    <section id="stiri" class="py-20 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="title-font text-5xl font-bold mb-12">Știri &amp; Analize</h2>
+            <div class="space-y-12">
+                <div class="flex flex-col md:flex-row gap-10 items-center">
+                    <img src="https://source.unsplash.com/random/700x400/?nba-playoff" alt="" class="md:w-5/12 rounded-3xl">
+                    <div>
+                        <div class="uppercase text-orange-500 text-sm">Liga Națională • Astăzi</div>
+                        <h3 class="text-3xl font-bold mt-3 leading-tight">U-BT Cluj rămâne lider după o victorie spectaculoasă</h3>
+                        <p class="text-zinc-400 mt-6">Echipa clujeană a dominat complet ultimul sfert.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="py-24 bg-gradient-to-r from-orange-600 to-amber-600 text-center">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="title-font text-5xl font-bold">Pregătit să intri pe teren?</h2>
+            <p class="mt-6 text-xl">Alătură-te comunității HOOPS și fii la curent cu tot ce mișcă în baschetul românesc și internațional.</p>
+            <form class="mt-12 max-w-md mx-auto space-y-6">
+                <input type="text" placeholder="Numele tău" class="w-full px-8 py-6 rounded-2xl bg-white/20 border border-white/30 placeholder:text-white/70 focus:outline-none">
+                <input type="email" placeholder="Email" class="w-full px-8 py-6 rounded-2xl bg-white/20 border border-white/30 placeholder:text-white/70 focus:outline-none">
+                <button type="button" class="w-full py-7 bg-black text-white font-bold rounded-2xl text-xl hover:bg-zinc-900 transition">Intră în echipă</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 text-center text-zinc-500 text-sm">
+        © 2026 HOOPS • Inspirat de pasiunea pentru baschet • Făcut cu ❤️ pentru România
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
