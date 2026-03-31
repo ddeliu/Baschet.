@@ -249,6 +249,240 @@
                 document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
             });
         });
-    </script>
+    </script><!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOOPS • Baschet România</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+
+        html { scroll-behavior: smooth; }
+
+        body { font-family: 'Inter', sans-serif; }
+        .title-font { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.04em; }
+
+        button, a { min-height: 44px; }
+
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.85), rgba(0,0,0,0.95)),
+                        url('https://source.unsplash.com/1600x900/?basketball,nba&auto=format&fit=crop&q=80') center/cover no-repeat;
+        }
+
+        .nba-card {
+            transition: all 0.3s ease;
+        }
+        .nba-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 40px -10px rgb(249 115 22 / 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-zinc-950 text-white">
+
+<!-- TOP BAR -->
+<div class="bg-black py-2 text-center text-[10px] tracking-widest border-b border-orange-500/30">
+    SEZONUL 2025-2026 • LIGA NAȚIONALĂ & NBA
+</div>
+
+<!-- NAVBAR -->
+<nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+            <span class="text-2xl">🏀</span>
+            <h1 class="title-font text-2xl text-orange-500 font-bold">HOOPS</h1>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex gap-6 text-sm">
+            <a href="#acasa" class="hover:text-orange-500">HOME</a>
+            <a href="#highlights">HIGHLIGHTS</a>
+            <a href="#jucatori">JUCĂTORI</a>
+            <a href="#echipe">ECHIPE</a>
+            <a href="#stiri">ȘTIRI</a>
+        </div>
+
+        <!-- Buttons -->
+        <div class="hidden md:flex gap-3">
+            <button class="bg-zinc-900 px-4 py-2 rounded-xl text-xs border border-orange-500/50">
+                LIVE
+            </button>
+            <a href="#contact" class="bg-orange-500 text-black px-4 py-2 rounded-xl text-sm font-semibold">
+                Join
+            </a>
+        </div>
+
+        <!-- Mobile Button -->
+        <button onclick="toggleMenu()" class="md:hidden text-xl">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden flex-col gap-4 px-4 pb-4 md:hidden text-sm">
+        <a href="#acasa">HOME</a>
+        <a href="#highlights">HIGHLIGHTS</a>
+        <a href="#jucatori">JUCĂTORI</a>
+        <a href="#echipe">ECHIPE</a>
+        <a href="#stiri">ȘTIRI</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="acasa" class="hero-bg min-h-[85vh] flex items-center">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+
+        <div class="inline-flex bg-white/10 px-4 py-2 rounded-full text-xs mb-4">
+            ● ASTĂZI • 4 MECI
+        </div>
+
+        <h2 class="title-font text-4xl sm:text-5xl md:text-6xl font-bold leading-tight">
+            EVERY DRIBBLE<br>COUNTS
+        </h2>
+
+        <p class="text-zinc-300 mt-4 text-sm sm:text-base">
+            Comunitatea ta de baschet. Știri și highlights.
+        </p>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="#highlights" class="bg-white text-black px-6 py-3 rounded-xl font-bold">
+                Highlights
+            </a>
+            <a href="#stiri" class="border border-white px-6 py-3 rounded-xl">
+                Știri
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- LIVE SCORES -->
+<section class="bg-zinc-900 py-6">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+
+            <div class="bg-zinc-800 p-4 rounded-xl flex justify-between">
+                <div>U-BT Cluj</div>
+                <div class="text-orange-500 font-bold">98-87</div>
+            </div>
+
+            <div class="bg-zinc-800 p-4 rounded-xl flex justify-between">
+                <div>CSM Oradea</div>
+                <div class="font-bold">112-104</div>
+            </div>
+
+            <div class="bg-zinc-800 p-4 rounded-xl flex justify-between">
+                <div>Lakers</div>
+                <div>121-118</div>
+            </div>
+
+            <div class="bg-zinc-800 p-4 rounded-xl text-center text-orange-500">
+                Toate scorurile →
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section id="highlights" class="py-12">
+    <div class="max-w-7xl mx-auto px-4">
+
+        <h2 class="title-font text-3xl mb-6">Highlights</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+            <div class="nba-card bg-zinc-900 rounded-xl overflow-hidden">
+                <img src="https://source.unsplash.com/800x450/?basketball-dunk" class="w-full">
+                <div class="p-4">
+                    <h3 class="font-bold">Dunk sezon</h3>
+                </div>
+            </div>
+
+            <div class="nba-card bg-zinc-900 rounded-xl overflow-hidden">
+                <img src="https://source.unsplash.com/800x450/?basketball-shot" class="w-full">
+                <div class="p-4">
+                    <h3 class="font-bold">3 pointer</h3>
+                </div>
+            </div>
+
+            <div class="nba-card bg-zinc-900 rounded-xl overflow-hidden">
+                <img src="https://source.unsplash.com/800x450/?basketball-block" class="w-full">
+                <div class="p-4">
+                    <h3 class="font-bold">Block decisiv</h3>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- JUCATORI -->
+<section id="jucatori" class="py-12 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-4">
+
+        <h2 class="title-font text-3xl text-center mb-8">Jucători</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+
+            <div>
+                <img src="https://source.unsplash.com/300x300/?nba-player" class="rounded-xl mb-2">
+                <h4>LeBron</h4>
+            </div>
+
+            <div>
+                <img src="https://source.unsplash.com/300x300/?curry" class="rounded-xl mb-2">
+                <h4>Curry</h4>
+            </div>
+
+            <div>
+                <img src="https://source.unsplash.com/300x300/?basketball-player" class="rounded-xl mb-2">
+                <h4>Ionescu</h4>
+            </div>
+
+            <div>
+                <img src="https://source.unsplash.com/300x300/?michael-jordan" class="rounded-xl mb-2">
+                <h4>Jordan</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="py-16 bg-orange-600 text-center">
+    <div class="max-w-md mx-auto px-4">
+
+        <h2 class="title-font text-3xl font-bold">Intră în echipă</h2>
+
+        <div class="mt-6 space-y-4">
+            <input type="text" placeholder="Nume" class="w-full px-4 py-3 rounded-xl text-black">
+            <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-xl text-black">
+            <button class="w-full bg-black py-3 rounded-xl text-white font-bold">
+                Trimite
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<footer class="bg-black py-6 text-center text-xs text-zinc-500">
+    © 2026 HOOPS
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('hidden');
+}
+</script>
+
+</body>
+</html>
 </body>
 </html>
